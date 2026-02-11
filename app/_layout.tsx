@@ -35,6 +35,7 @@ export default function RootLayout() {
           headerStyle: {
             backgroundColor: "#714503",
           },
+          headerTintColor: "#fff",
         }}
       />
     </Stack>
